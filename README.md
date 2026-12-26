@@ -1,0 +1,1 @@
+Walks a worktree inventory file path argument, drops adjacent duplicates, and lists missing git worktree paths.
